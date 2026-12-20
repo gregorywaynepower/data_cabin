@@ -16,12 +16,15 @@ website:
         - icon: linkedin
           text: LinkedIn
           href: https://www.linkedin.com/in/gregorywpower/
+          target: _blank
         - icon: github
           text: GitHub
           href: https://github.com/gregorywaynepower
+          target: _blank
         - icon: bluesky
           text: Bluesky
           href: https://bsky.app/profile/gregorywpower.bsky.social
+          target: _blank
   twitter-card: true
   open-graph: true
 
