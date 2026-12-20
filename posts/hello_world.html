@@ -84,11 +84,13 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="../styles.css">
 <meta property="og:title" content="Hello World – Data Cabin">
 <meta property="og:description" content="My first post">
-<meta property="og:image" content="../assets/gregory_power.jpeg">
+<meta property="og:image" content="https://gregorywaynepower.github.io/data_cabin/assets/gregory_power.jpeg">
 <meta property="og:site_name" content="Data Cabin">
+<meta property="og:image:height" content="400">
+<meta property="og:image:width" content="400">
 <meta name="twitter:title" content="Hello World – Data Cabin">
 <meta name="twitter:description" content="My first post">
-<meta name="twitter:image" content="../assets/gregory_power.jpeg">
+<meta name="twitter:image" content="https://gregorywaynepower.github.io/data_cabin/assets/gregory_power.jpeg">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -486,7 +488,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/gregorywaynepower\.github\.io\/data_cabin\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

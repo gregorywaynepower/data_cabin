@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Data Cabin</title>
+<link>https://gregorywaynepower.github.io/data_cabin/</link>
+<atom:link href="https://gregorywaynepower.github.io/data_cabin/index.xml" rel="self" type="application/rss+xml"/>
+<description>Data Cabin is a blog by Gregory Power</description>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Tue, 03 Nov 2026 05:00:00 GMT</lastBuildDate>
+<item>
+  <title>Hello World</title>
+  <dc:creator>Gregory Power</dc:creator>
+  <link>https://gregorywaynepower.github.io/data_cabin/posts/hello_world.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>Hello World of Blogs!</p>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>news</category>
+  <guid>https://gregorywaynepower.github.io/data_cabin/posts/hello_world.html</guid>
+  <pubDate>Tue, 03 Nov 2026 05:00:00 GMT</pubDate>
+  <media:content url="https://gregorywaynepower.github.io/data_cabin/assets/gregory_power.jpeg" medium="image" type="image/jpeg" height="144" width="144"/>
+</item>
+</channel>
+</rss>
